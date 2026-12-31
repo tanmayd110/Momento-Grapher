@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './ContactUs.css'
 import axios from 'axios'
-
+import { BACKEND_BASE_URL } from '../.env'
 function ContactUs() {
   const [submissionMessage, setSubmissionMessage] = useState('')
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -26,7 +26,7 @@ function ContactUs() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/contact",
+        `${BACKEND_BASE_URL}/api/contact`,
         formData
       );
 
