@@ -7,7 +7,7 @@ require("dotenv").config({ path: path.join(__dirname, ".env") });
 
 const app = express();
 
-app.use(cors({ origin: "http://localhost:5173"}));
+app.use(cors({ origin: "Process.env.Frontend_URL" })); // Allow requests from the frontend URL
 app.use(express.json());
 
 app.post("/api/contact", async (req, res) => {
