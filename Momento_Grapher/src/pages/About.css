@@ -1,0 +1,122 @@
+.about-page {
+  left: 50%;
+  margin-top: 50px;
+  padding: 0 10px;
+  position: relative;
+  transform: translateX(-50%);
+  width: 95vw;
+}
+
+.about-story {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  min-height: clamp(320px, 43vw, 540px);
+}
+
+.about-story + .about-story {
+  margin-top: 10px;
+}
+
+.about-story-image {
+  min-height: 100%;
+  overflow: hidden;
+}
+
+.about-story-image img {
+  display: block;
+  height: 80%;
+  object-fit:contain;
+  width: 80%;
+ 
+}
+
+.about-story-content {
+  align-items: flex-start;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(1.5rem, 5vw, 5rem);
+}
+
+.about-story--image-right .about-story-image {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.about-story--image-right .about-story-content {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.about-story-label {
+  color: #a66e4c;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+}
+
+.about-story-title {
+  color: #282522;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.25rem, 4.5vw, 4.5rem);
+  font-weight: 400;
+  letter-spacing: -0.05em;
+  line-height: 1.05;
+  margin: 0 0 1rem;
+  max-width: 10ch;
+}
+
+.about-story-quote {
+  border-left: 2px solid #a66e4c;
+  color: #625d58;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.05rem, 1.6vw, 1.35rem);
+  line-height: 1.7;
+  margin: 0;
+  max-width: 38ch;
+  padding-left: 1.25rem;
+}
+
+@media (max-width: 700px) {
+  .about-story {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .about-story-image {
+    align-items: center;
+    display: flex;
+    height: clamp(260px, 68vw, 400px);
+    justify-content: center;
+  }
+
+  .about-story-content,
+  .about-story--image-right .about-story-content {
+    align-items: center;
+    grid-column: 1;
+    grid-row: auto;
+    min-height: 260px;
+    padding: clamp(1.5rem, 7vw, 3rem);
+    text-align: center;
+  }
+
+  .about-story--image-right .about-story-image {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .about-story-title {
+    font-size: clamp(2rem, 8vw, 3.25rem);
+    text-align: center;
+  }
+
+  .about-story-quote {
+    border-left: 0;
+    border-top: 2px solid #a66e4c;
+    padding: 1rem 0 0;
+    text-align: center;
+  }
+}

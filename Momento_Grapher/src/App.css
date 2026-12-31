@@ -1,0 +1,45 @@
+:root {
+  --site-header-offset: calc(clamp(36px, 4vw, 52px) + 1.2rem + 1px);
+}
+
+.single-page-content {
+  padding-top: var(--site-header-offset);
+  width: 100%;
+  margin-top:25px;
+}
+
+.content-section {
+  scroll-margin-top: var(--site-header-offset);
+}
+
+.home-section {
+  padding-top: 8px;
+}
+
+.simple-page-section {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  min-height: 70vh;
+  padding: 4rem 1.25rem;
+
+}
+
+.simple-page-section h1 {
+  color: #282522;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 400;
+  margin: 0;
+}
+
+.contact-section {
+  background: #e9e4da;
+  padding: clamp(2rem, 6vw, 5rem) clamp(1rem, 5vw, 4rem);
+}
+
+@media (max-width: 540px) {
+  :root {
+    --site-header-offset: calc(clamp(36px, 4vw, 52px) + 35px + 0.35rem + 1.2rem + 1px);
+  }
+}

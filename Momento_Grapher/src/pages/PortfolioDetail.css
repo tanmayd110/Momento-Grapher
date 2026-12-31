@@ -1,0 +1,130 @@
+.portfolio-detail {
+  background: #e9e4da;
+  color: #282522;
+  min-height: 100vh;
+  padding: clamp(1.5rem, 5vw, 4rem);
+  padding-top: calc(var(--site-header-offset) + 1.5rem);
+}
+
+.portfolio-back-link {
+  color: inherit;
+  display: inline-block;
+  margin-bottom: clamp(1.5rem, 4vw, 3rem);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.portfolio-detail article {
+  align-items: center;
+  display: grid;
+  gap: clamp(2rem, 6vw, 6rem);
+  grid-template-columns: minmax(0, 1.4fr) minmax(250px, 0.8fr);
+  margin: 0 auto;
+  max-width: 1280px;
+}
+
+.portfolio-detail-gallery {
+  margin: clamp(3rem, 7vw, 6rem) auto 0;
+  max-width: 1280px;
+}
+
+.portfolio-detail-gallery h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  margin: 0 0 1.5rem;
+}
+
+.portfolio-detail-gallery-row {
+  display: grid;
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+  margin-bottom: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.portfolio-detail-gallery-row--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.portfolio-detail-gallery-row--double {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.portfolio-detail-gallery-row img {
+  aspect-ratio: 4 / 3;
+  display: block;
+  object-fit: cover;
+  width: 100%;
+}
+
+.portfolio-detail-gallery-row--single img {
+  aspect-ratio: 16 / 7;
+}
+
+.portfolio-detail-image {
+  display: block;
+  max-height: 75vh;
+  min-height: 360px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.portfolio-detail-copy > p:first-child {
+  color: #796a59;
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+}
+
+.portfolio-detail-copy h1,
+.portfolio-detail--not-found h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(3rem, 7vw, 6rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin: 0;
+}
+
+.portfolio-detail-divider {
+  background: #a66e4c;
+  height: 1px;
+  margin: 1.5rem 0;
+  width: 3.5rem;
+}
+
+.portfolio-detail-copy .portfolio-detail-description {
+  color: #625d58;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.1rem, 1.8vw, 1.4rem);
+  line-height: 1.7;
+  margin: 0 0 2rem;
+  max-width: 34ch;
+}
+
+.portfolio-detail-return {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+
+.portfolio-detail--not-found h1 {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+}
+
+@media (max-width: 760px) {
+  .portfolio-detail article {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .portfolio-detail-image {
+    max-height: 60vh;
+    min-height: 300px;
+  }
+
+}
+
+@media (max-width: 560px) {
+  .portfolio-detail-gallery-row--double {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

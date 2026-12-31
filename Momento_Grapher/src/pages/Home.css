@@ -1,0 +1,187 @@
+.home-carousel {
+  left: 50%;
+  position: relative;
+  transform: translateX(-50%);
+  width: 80vw;
+}
+
+.carousel-frame {
+  background: #342e2a;
+  border-radius: 1rem;
+  height: clamp(320px, 54vw, 570px);
+  isolation: isolate;
+  overflow: hidden;
+  position: relative;
+}
+
+.carousel-image,
+.carousel-overlay {
+  height: 100%;
+  inset: 0;
+  position: absolute;
+  width: 100%;
+}
+
+.carousel-image {
+  object-fit: cover;
+}
+
+.carousel-overlay {
+  background: linear-gradient(90deg, rgb(0 0 0 / 62%), transparent 85%),
+    linear-gradient(0deg, rgb(0 0 0 / 25%), transparent 60%);
+}
+
+.carousel-copy {
+  bottom: clamp(2rem, 7vw, 5rem);
+  color: #fff;
+  left: clamp(1.5rem, 7vw, 5rem);
+  max-width: min(720px, 78%);
+  position: absolute;
+}
+
+.carousel-category {
+  font-size: clamp(0.7rem, 1.2vw, 0.85rem);
+  font-weight: 600;
+  letter-spacing: 0.17em;
+  margin: 0 0 1rem;
+  text-transform: uppercase;
+}
+
+.carousel-copy h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.25rem, 6.3vw, 5rem);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1.05;
+  margin: 0;
+}
+
+.carousel-arrow {
+  align-items: center;
+  background: rgb(255 255 255 / 88%);
+  border: 0;
+  border-radius: 50%;
+  color: #282522;
+  cursor: pointer;
+  display: flex;
+  height: 2.75rem;
+  justify-content: center;
+  padding: 0;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: background-color 160ms ease;
+  width: 2.75rem;
+}
+
+.carousel-arrow:hover {
+  background: #fff;
+}
+
+.carousel-arrow:focus-visible,
+.carousel-indicator:focus-visible {
+  outline: 3px solid #a66e4c;
+  outline-offset: 3px;
+}
+
+.carousel-arrow svg {
+  fill: none;
+  height: 1.35rem;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+  width: 1.35rem;
+}
+
+.carousel-arrow-previous {
+  left: 1rem;
+}
+
+.carousel-arrow-next {
+  right: 1rem;
+}
+
+.carousel-footer {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0.25rem 0;
+}
+
+.carousel-indicators {
+  align-items: center;
+  display: flex;
+  gap: 0.55rem;
+}
+
+.carousel-indicator {
+  background: #d3cec8;
+  border: 0;
+  border-radius: 1rem;
+  cursor: pointer;
+  height: 0.45rem;
+  padding: 0;
+  transition: background-color 160ms ease, width 160ms ease;
+  width: 1.25rem;
+}
+
+.carousel-indicator.active {
+  background: #a66e4c;
+  width: 2rem;
+}
+
+.carousel-count {
+  color: #716b64;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+}
+
+.visually-hidden {
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+@media (max-width: 600px) {
+  .carousel-frame {
+    height: clamp(340px, 92vw, 500px);
+  }
+
+  .carousel-copy {
+    bottom: 2.5rem;
+    left: 1.5rem;
+    max-width: calc(100% - 3rem);
+  }
+
+  .carousel-copy h1 {
+    font-size: clamp(2.2rem, 10vw, 3.5rem);
+  }
+
+  .carousel-arrow {
+    height: 2.35rem;
+    width: 2.35rem;
+  }
+
+  .carousel-arrow-previous {
+    left: 0.75rem;
+  }
+
+  .carousel-arrow-next {
+    right: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
